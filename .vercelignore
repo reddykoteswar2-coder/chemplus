@@ -3,3 +3,5 @@ Dockerfile
 scripts
 firebase.json
 apphosting.yaml
+.vercel-cli
+.env.local

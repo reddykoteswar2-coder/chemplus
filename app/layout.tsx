@@ -42,7 +42,7 @@ export const metadata: Metadata = {
       "Your trusted partner in pharmaceutical reference standards, API products, custom synthesis, and analytical services. Quality products and reliable service across India.",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-image.png?v=2",
         width: 1200,
         height: 630,
         alt: "ChemPlus Pharma Private Limited",
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     title: "ChemPlus Pharma Private Limited",
     description:
       "Your trusted partner in pharmaceutical reference standards, API products, and custom synthesis.",
-    images: ["/og-image.png"],
+    images: ["/og-image.png?v=2"],
   },
   robots: {
     index: true,

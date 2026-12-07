@@ -21,3 +21,6 @@ apphosting.local.yaml
 
 # vercel
 .vercel
+
+# repo-local vercel CLI login (contains auth token)
+.vercel-cli/
