@@ -62,6 +62,7 @@ All products, impurities and related items live in `data/products.json`. Edit th
 1. Run `pnpm admin:hash` and type a password. It prints `ADMIN_PASSWORD_HASH` and `SESSION_SECRET`.
 2. Set those two and `ADMIN_USERNAME` on your host.
 3. Choose where changes are saved:
+   - **Vercel Blob (used on the live site):** create a *private* Blob store, upload `data/products.json` to it as `products.json`, then connect the store to the project for Production only. Vercel adds `BLOB_STORE_ID` itself. Every save first copies the previous version to `backups/` in the store. After this, `data/products.json` is only a starting copy, so edit products in the admin area.
    - **GitHub (works on any host):** create a fine-grained token limited to this repository with *Contents: read and write*. Set `CATALOG_GITHUB_TOKEN`, `CATALOG_GITHUB_REPO` and, if it is not `main`, `CATALOG_GITHUB_BRANCH`. Every save is a commit, so any change can be undone in GitHub.
    - **File (own server only):** copy `data/products.json` to a persistent disk and set `CATALOG_FILE` to its path. Do not use this on Vercel or Firebase, where the disk is not kept.
 4. Redeploy, then sign in at `/admin/login`.
@@ -71,7 +72,9 @@ In development, saves go straight to `data/products.json`.
 ### How it behaves
 
 - Public pages read the saved catalog and refresh after each save. On hosts with several server instances, the others catch up within 5 minutes.
-- If GitHub cannot be reached, public pages use the copy built into the site.
+- With Vercel Blob, the saved file is re-read at most once an hour between saves, to stay within the free plan.
+- To undo a change on Vercel Blob, download a file from `backups/` and use **Import JSON**.
+- If the storage cannot be reached, public pages use the copy built into the site.
 - If someone else saved after you opened a page, your save is refused instead of overwriting theirs.
 - New CAS numbers must have a valid check digit. Weight and formula mismatches only show a warning.
 - Changing an ID changes the web address. The form warns you first.
@@ -267,6 +270,7 @@ pnpm start
 | `RESEND_API_KEY` | Resend key for the contact form | Yes, for email |
 | `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET` | Admin login | Yes, for `/admin` |
 | `CATALOG_GITHUB_TOKEN`, `CATALOG_GITHUB_REPO`, `CATALOG_GITHUB_BRANCH` | Save products to GitHub | One storage option, for `/admin` |
+| `BLOB_STORE_ID` | Save products to Vercel Blob. Added by Vercel when a store is connected | One storage option, for `/admin` |
 | `CATALOG_FILE` | Save products to a file on a persistent disk | One storage option, for `/admin` |
 | `EMAIL_FROM` | Sender address (must be on a Resend-verified domain) | No (default: `onboarding@resend.dev`) |
 | `EMAIL_TO` | Where contact form submissions are sent | No (default: `admin@chempluspharma.com`) |

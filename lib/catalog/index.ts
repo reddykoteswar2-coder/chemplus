@@ -2,16 +2,17 @@ import { unstable_cache } from "next/cache"
 import { cache } from "react"
 import type { Catalog } from "./schema"
 import { buildSearchIndex } from "./search"
-import { bundledCatalog, getStore } from "./store"
+import { bundledCatalog, getStore, usesBlob } from "./store"
 
 export const CATALOG_TAG = "catalog"
 
 const readCached = unstable_cache(async () => (await getStore().read()).catalog, ["catalog"], {
   tags: [CATALOG_TAG],
-  revalidate: 300,
+  // Saves refresh this straight away. Blob is re-read hourly at most, because its free plan limits monthly reads.
+  revalidate: usesBlob() ? 3600 : 300,
 })
 
-/** The catalog for public pages. Cached, refreshed on every admin save and at least every 5 minutes. */
+/** The catalog for public pages. Cached, refreshed on every admin save and on a timer. */
 export const getCatalog = cache(async (): Promise<Catalog> => {
   try {
     return await readCached()

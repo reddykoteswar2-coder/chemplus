@@ -6,7 +6,7 @@ import { test } from "node:test"
 import { formulaWeight, isValidCas, itemWarnings } from "../lib/catalog/checks"
 import { CatalogError, compareCatalogs, removeProduct, replaceCatalog, upsertProduct } from "../lib/catalog/edit"
 import { buildSearchIndex, searchIndex } from "../lib/catalog/search"
-import { bundledCatalog, createFileStore, createGitHubStore, getStore } from "../lib/catalog/store"
+import { bundledCatalog, createBlobStore, createFileStore, createGitHubStore, getStore } from "../lib/catalog/store"
 
 const catalog = bundledCatalog()
 const semaglutide = catalog.products.find((p) => p.id === "semaglutide")!
@@ -114,6 +114,46 @@ test("the GitHub store sends the revision and reports conflicts", async (t) => {
   await assert.rejects(store.write(catalog, "old", "Save"), CatalogError)
   status = 500
   await assert.rejects(store.write(catalog, "abc", "Save"), (error) => !(error instanceof CatalogError))
+})
+
+test("the Blob store keeps a backup and rejects stale saves", async (t) => {
+  process.env.BLOB_READ_WRITE_TOKEN = "vercel_blob_rw_teststore_secret"
+  t.after(() => delete process.env.BLOB_READ_WRITE_TOKEN)
+  let etag = '"one"'
+  let status = 200
+  const puts: { path: string; ifMatch: string | null; body: string }[] = []
+  t.mock.method(globalThis, "fetch", async (input: string | URL | Request, init?: RequestInit) => {
+    const url = new URL(input instanceof Request ? input.url : String(input))
+    if (init?.method !== "PUT") {
+      return new Response(JSON.stringify(catalog), { headers: { etag: `W/${etag}`, "content-type": "application/json", "last-modified": new Date().toUTCString() } })
+    }
+    const path = url.searchParams.get("pathname") ?? url.pathname
+    const ifMatch = new Headers(init.headers).get("x-if-match")
+    puts.push({ path, ifMatch, body: String(init.body) })
+    if (ifMatch && status !== 200) return Response.json({ error: { code: "precondition_failed", message: "ETag mismatch" } }, { status })
+    return Response.json({ url: "u", downloadUrl: "d", pathname: path, contentType: "application/json", contentDisposition: "", etag: '"two"' })
+  })
+  assert.equal(getStore().kind, "blob")
+  const store = createBlobStore()
+  const { revision, catalog: read } = await store.read()
+  assert.equal(revision, '"one"')
+  assert.equal(read.products.length, 17)
+
+  assert.equal(await store.write(removeProduct(read, "glucagon"), revision, ""), '"two"')
+  assert.equal(puts.length, 2)
+  assert.match(puts[0].path, /backups\//)
+  assert.equal(JSON.parse(puts[0].body).products.length, 17)
+  assert.equal(puts[1].ifMatch, '"one"')
+  assert.equal(JSON.parse(puts[1].body).products.length, 16)
+
+  // Changed before the save started: nothing is written
+  etag = '"other"'
+  await assert.rejects(store.write(read, revision, ""), CatalogError)
+  assert.equal(puts.length, 2)
+  // Changed while saving: the store itself refuses
+  etag = '"one"'
+  status = 412
+  await assert.rejects(store.write(read, revision, ""), CatalogError)
 })
 
 test("saving is refused when no storage is configured", async () => {

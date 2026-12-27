@@ -93,8 +93,8 @@ export function AdminProductList({ rows, revision, readOnly }: { rows: Row[]; re
 
       {readOnly && (
         <p className={`${warningClass} mb-4`}>
-          Saving is not set up on this server, so changes will be rejected. Add CATALOG_GITHUB_TOKEN and CATALOG_GITHUB_REPO, or
-          CATALOG_FILE. The README explains how.
+          Saving is not set up on this server, so changes will be rejected. Connect a Vercel Blob store, or add
+          CATALOG_GITHUB_TOKEN and CATALOG_GITHUB_REPO, or CATALOG_FILE. The README explains how.
         </p>
       )}
       {error && <p role="alert" className={`${errorClass} mb-4`}>{error}</p>}
