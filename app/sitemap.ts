@@ -1,57 +1,18 @@
-import { MetadataRoute } from 'next'
+import type { MetadataRoute } from "next"
+import { getCatalog } from "@/lib/catalog"
+import { SITE_URL } from "@/lib/site"
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = 'https://chempluspharma.com'
+export const revalidate = 300
 
+export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
+  const catalog = await getCatalog()
+  const pages = ["", "/about", "/products", "/services", "/contact"]
+  const products = catalog.products.flatMap((product) => [
+    `/products/${product.id}`,
+    ...product.impurities.map((item) => `/products/${product.id}/${item.id}`),
+  ])
   return [
-    {
-      url: baseUrl,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 1,
-    },
-    {
-      url: `${baseUrl}/about`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/products`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.9,
-    },
-    {
-      url: `${baseUrl}/products/terlipressin`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/products/octreotide`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/products/semaglutide`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/services`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.7,
-    },
+    ...pages.map((path) => ({ url: `${SITE_URL}${path}` })),
+    ...products.map((path) => ({ url: `${SITE_URL}${path}`, lastModified: catalog.updatedAt })),
   ]
 }
-

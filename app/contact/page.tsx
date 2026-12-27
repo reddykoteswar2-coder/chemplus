@@ -9,7 +9,7 @@ import { MapPin, Mail, Send, User, Phone, MessageSquare } from "lucide-react"
 import { LogoLoader } from "@/components/logo-loader"
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
-import { HeroCarousel } from "@/components/hero-carousel"
+import { CONTACT_FORM } from "@/lib/constants"
 import { sendContactEmail } from "@/app/actions/send-email"
 
 export default function ContactPage() {
@@ -22,6 +22,24 @@ export default function ContactPage() {
     phone: "",
     message: "",
   })
+  // Hidden from people; only bots fill it in
+  const [website, setWebsite] = useState("")
+
+  // Links from product pages carry the product, so start the message for the visitor
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search)
+    const product = params.get("product")?.slice(0, 300)
+    if (!product) return
+    const cas = params.get("cas")?.slice(0, 40)
+    const cat = params.get("cat")?.slice(0, 60)
+    const lines = [
+      `I would like a quote for: ${product}`,
+      cas && `CAS No: ${cas}`,
+      cat && `CP CAT No: ${cat}`,
+      "Quantity needed: ",
+    ].filter(Boolean)
+    setFormData((prev) => (prev.message ? prev : { ...prev, message: lines.join("\n") }))
+  }, [])
 
   // Handle scrolling to message form and focusing first input when hash is present
   useEffect(() => {
@@ -82,7 +100,7 @@ export default function ContactPage() {
     setErrorMessage("")
 
     try {
-      const result = await sendContactEmail(formData)
+      const result = await sendContactEmail({ ...formData, website })
 
       if (result.success) {
         setSuccessMessage("Message sent successfully! We'll get back to you soon.")
@@ -107,8 +125,6 @@ export default function ContactPage() {
     <div className="min-h-screen bg-black text-white">
       <Header />
       <div className="pt-20 sm:pt-24 md:pt-24 lg:pt-24">
-        {/* <HeroCarousel /> */}
-
         {/* Hero Section */}
         <section className="pt-6 sm:pt-8 pb-16 sm:pb-20 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
           <div className="absolute inset-0 overflow-hidden pointer-events-none">
@@ -292,6 +308,18 @@ export default function ContactPage() {
 
                   {/* Form */}
                   <form className="space-y-6 sm:space-y-7" onSubmit={handleSubmit}>
+                    <div className="absolute -left-[9999px]" aria-hidden="true">
+                      <label htmlFor="website">Leave this empty</label>
+                      <input
+                        id="website"
+                        name="website"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={website}
+                        onChange={(e) => setWebsite(e.target.value)}
+                      />
+                    </div>
+
                     {/* Full Name Field */}
                     <div className="space-y-2">
                       <label htmlFor="fullName" className="flex items-center gap-2 text-sm font-semibold text-white">
@@ -305,6 +333,7 @@ export default function ContactPage() {
                           id="fullName"
                           name="fullName"
                           value={formData.fullName}
+                          maxLength={CONTACT_FORM.MAX_NAME_LENGTH}
                           onChange={handleChange}
                           required
                           disabled={isLoading}
@@ -328,6 +357,7 @@ export default function ContactPage() {
                           id="email"
                           name="email"
                           value={formData.email}
+                          maxLength={CONTACT_FORM.MAX_EMAIL_LENGTH}
                           onChange={handleChange}
                           required
                           disabled={isLoading}
@@ -351,6 +381,7 @@ export default function ContactPage() {
                           id="phone"
                           name="phone"
                           value={formData.phone}
+                          maxLength={CONTACT_FORM.MAX_PHONE_LENGTH}
                           onChange={handleChange}
                           disabled={isLoading}
                           className="w-full pl-12 pr-5 py-4 rounded-xl bg-black/50 border border-white/10 focus:ring-2 focus:ring-cyan-500/50 focus:border-cyan-500/50 outline-none transition-all text-sm sm:text-base text-white placeholder:text-white/40 shadow-lg focus:shadow-xl focus:shadow-cyan-500/20 focus:scale-[1.01] disabled:opacity-50 backdrop-blur-sm"
@@ -372,6 +403,7 @@ export default function ContactPage() {
                           id="message"
                           name="message"
                           value={formData.message}
+                          maxLength={CONTACT_FORM.MAX_MESSAGE_LENGTH}
                           onChange={handleChange}
                           rows={5}
                           required

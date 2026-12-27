@@ -3,6 +3,8 @@
  * Centralizes environment variable access and validation
  */
 
+import { SITE_URL } from './site'
+
 interface AppConfig {
   // Server configuration
   nodeEnv: string
@@ -50,12 +52,12 @@ export const config: AppConfig = {
   resendApiKey: process.env.RESEND_API_KEY || '',
   
   email: {
-    from: 'onboarding@resend.dev',
-    to: 'admin@chempluspharma.com',
+    from: getEnvVar('EMAIL_FROM', 'onboarding@resend.dev'),
+    to: getEnvVar('EMAIL_TO', 'admin@chempluspharma.com'),
   },
 
-  appUrl: 'https://chempluspharma.com',
-  publicAppUrl: 'https://chempluspharma.com',
+  appUrl: SITE_URL,
+  publicAppUrl: SITE_URL,
 }
 
 // Warn (don't throw) so builds without secrets still succeed; send-email handles a missing key

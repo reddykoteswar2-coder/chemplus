@@ -1,13 +1,14 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
+import { SITE_URL } from "@/lib/site"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://chempluspharma.com"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: "ChemPlus Pharma Private Limited | Pharmaceutical Reference Standards & API",
     template: "%s | ChemPlus Pharma",
@@ -35,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://chempluspharma.com",
+    url: "./",
     siteName: "ChemPlus Pharma Private Limited",
     title: "ChemPlus Pharma Private Limited | Pharmaceutical Reference Standards & API",
     description:
@@ -69,7 +70,8 @@ export const metadata: Metadata = {
   },
   // Favicon and app icons come from app/favicon.ico, app/icon.png and app/apple-icon.png
   alternates: {
-    canonical: "https://chempluspharma.com",
+    // Resolves to the address of each page, so every page is its own canonical
+    canonical: "./",
   },
 }
 

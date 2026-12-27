@@ -53,6 +53,29 @@ A modern pharmaceutical trading platform built with Next.js, TypeScript, and Tai
 5. **Open your browser**
    Navigate to [http://localhost:3000](http://localhost:3000)
 
+## Managing products
+
+All products, impurities and related items live in `data/products.json`. Edit them at `/admin/products`.
+
+### Set up the admin area
+
+1. Run `pnpm admin:hash` and type a password. It prints `ADMIN_PASSWORD_HASH` and `SESSION_SECRET`.
+2. Set those two and `ADMIN_USERNAME` on your host.
+3. Choose where changes are saved:
+   - **GitHub (works on any host):** create a fine-grained token limited to this repository with *Contents: read and write*. Set `CATALOG_GITHUB_TOKEN`, `CATALOG_GITHUB_REPO` and, if it is not `main`, `CATALOG_GITHUB_BRANCH`. Every save is a commit, so any change can be undone in GitHub.
+   - **File (own server only):** copy `data/products.json` to a persistent disk and set `CATALOG_FILE` to its path. Do not use this on Vercel or Firebase, where the disk is not kept.
+4. Redeploy, then sign in at `/admin/login`.
+
+In development, saves go straight to `data/products.json`.
+
+### How it behaves
+
+- Public pages read the saved catalog and refresh after each save. On hosts with several server instances, the others catch up within 5 minutes.
+- If GitHub cannot be reached, public pages use the copy built into the site.
+- If someone else saved after you opened a page, your save is refused instead of overwriting theirs.
+- New CAS numbers must have a valid check digit. Weight and formula mismatches only show a warning.
+- Changing an ID changes the web address. The form warns you first.
+
 ## Project Structure
 
 ```
@@ -91,7 +114,7 @@ A modern pharmaceutical trading platform built with Next.js, TypeScript, and Tai
 | **Backend ID** | `chemplus-pharma` (set in `firebase.json`) |
 | **Deploy method** | Local source deploy via the Firebase CLI (`firebase deploy --only apphosting`), run from the unzipped project folder. App Hosting's automatic Git rollouts only support GitHub, so they aren't used |
 | **Build** | Runs in Google Cloud Build: `pnpm install --frozen-lockfile` then `next build`. The package manager is detected from `pnpm-lock.yaml` |
-| **Secrets** | None in Secret Manager. The Resend API key is set in `lib/config.ts` |
+| **Secrets** | `RESEND_API_KEY`, plus the admin and storage variables, in Secret Manager |
 | **Billing** | The Firebase project must be on the **Blaze** (pay-as-you-go) plan |
 
 ### Configuration files
@@ -144,12 +167,12 @@ The CLI uploads the source (minus the `ignore` paths in `firebase.json`), trigge
 
 | Variable | Source on Firebase | Where to change it |
 |----------|--------------------|--------------------|
-| Resend API key | Hardcoded in `lib/config.ts` (`resendApiKey`) | Edit `lib/config.ts`, redeploy |
+| `RESEND_API_KEY` | Secret | Add it with `firebase apphosting:secrets:set`, then reference it in `apphosting.yaml` |
+| Admin and storage variables | Secret (see [Managing products](#managing-products)) | Same as above |
 | `EMAIL_FROM` | Inline value in `apphosting.yaml` | Edit `apphosting.yaml`, redeploy |
 | `EMAIL_TO` | Inline value in `apphosting.yaml` | Edit `apphosting.yaml`, redeploy |
 | `NEXT_TELEMETRY_DISABLED` | Inline value in `apphosting.yaml` | — |
 
-> **Security note:** the Resend API key is in the source code, so anyone with this archive can send email from the account. Share the archive only with people who deploy the site, and replace the key in `lib/config.ts` if the archive is ever shared more widely.
 
 ### Scaling and cost
 
@@ -187,9 +210,9 @@ Then load `/`, `/products` and one impurity page (e.g. `/products/semaglutide/im
 |---------|--------------------|
 | `firebase deploy` says the backend doesn't exist | Wrong project selected. Run `firebase use` and check `.firebaserc`, or create the backend (step 3). |
 | Build fails at `pnpm install` with a lockfile error | `pnpm-lock.yaml` is out of sync with `package.json`. Run `pnpm install` and deploy again. Keep `pnpm-workspace.yaml` in the folder, and don't add a `package-lock.json`. |
-| Contact form fails to send | Check the runtime logs for the Resend error; confirm the key in `lib/config.ts` is valid. |
+| Contact form fails to send | Check the runtime logs for the Resend error; confirm `RESEND_API_KEY` is set and valid. |
 | Emails fail with a Resend domain error | `EMAIL_FROM` must use a domain verified in Resend (`onboarding@resend.dev` only works for testing). |
-| Structure panel shows only the formula, not an image | The image file named in `lib/*-data.ts` (`structureImage`) isn't in `public/`. Filenames are case-sensitive in production. |
+| Structure panel shows only the formula, not an image | The image file named in `data/products.json` (`structureImage`) isn't in `public/`. Filenames are case-sensitive in production. |
 | Deploy blocked with a billing error | The project isn't on the Blaze plan. |
 
 ## Alternative: Docker / EC2
@@ -235,6 +258,10 @@ pnpm start
 
 | Variable | Description | Required |
 |----------|-------------|----------|
+| `RESEND_API_KEY` | Resend key for the contact form | Yes, for email |
+| `ADMIN_USERNAME`, `ADMIN_PASSWORD_HASH`, `SESSION_SECRET` | Admin login | Yes, for `/admin` |
+| `CATALOG_GITHUB_TOKEN`, `CATALOG_GITHUB_REPO`, `CATALOG_GITHUB_BRANCH` | Save products to GitHub | One storage option, for `/admin` |
+| `CATALOG_FILE` | Save products to a file on a persistent disk | One storage option, for `/admin` |
 | `EMAIL_FROM` | Sender address (must be on a Resend-verified domain) | No (default: `onboarding@resend.dev`) |
 | `EMAIL_TO` | Where contact form submissions are sent | No (default: `admin@chempluspharma.com`) |
 | `PORT` | Server port (Docker / manual only; App Hosting sets it) | No (default: 3000) |
@@ -247,6 +274,9 @@ pnpm start
 - `pnpm build` - Build for production
 - `pnpm start` - Start production server
 - `pnpm lint` - Run ESLint
+- `pnpm typecheck` - Check TypeScript
+- `pnpm test` - Run the tests
+- `pnpm admin:hash` - Create the admin password hash and session secret
 - `pnpm deploy:firebase` - Deploy to Firebase App Hosting
 - `./scripts/deploy.sh` - Deploy with Docker on EC2
 

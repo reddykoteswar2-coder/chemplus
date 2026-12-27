@@ -1,0 +1,722 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-27T09:06:35.553Z",
+  "products": [
+    {
+      "id": "abaloparatide",
+      "name": "Abaloparatide",
+      "status": "In Stock",
+      "casNo": "247062-33-5",
+      "molecularFormula": "C174H300N56O49",
+      "molecularWeight": "3961.59",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "desmopressin",
+      "name": "Desmopressin",
+      "status": "In Stock",
+      "casNo": "16679-58-6",
+      "molecularFormula": "C46H64N14O12S2",
+      "molecularWeight": "1069.22",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "glucagon",
+      "name": "Glucagon",
+      "status": "In Stock",
+      "casNo": "16941-32-5",
+      "molecularFormula": "C153H225N43O49S",
+      "molecularWeight": "3482.75",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "icatibant",
+      "name": "Icatibant",
+      "status": "In Stock",
+      "casNo": "138614-30-9",
+      "molecularFormula": "C59H89N19O13S",
+      "molecularWeight": "1304.53",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "lanreotide",
+      "name": "Lanreotide",
+      "status": "In Stock",
+      "casNo": "108736-35-2",
+      "molecularFormula": "C54H69N11O10S2",
+      "molecularWeight": "1096.32",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "leuprolide",
+      "name": "Leuprolide",
+      "status": "In Stock",
+      "casNo": "53714-56-0",
+      "molecularFormula": "C59H84N16O12",
+      "molecularWeight": "1209.40",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "linaclotide",
+      "name": "Linaclotide",
+      "status": "In Stock",
+      "casNo": "851199-59-2",
+      "molecularFormula": "C65H104N18O26S4",
+      "molecularWeight": "1681.89",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "liraglutide",
+      "name": "Liraglutide",
+      "status": "In Stock",
+      "casNo": "204656-20-2",
+      "molecularFormula": "C172H265N43O51",
+      "molecularWeight": "3751.20",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "octreotide",
+      "name": "Octreotide",
+      "status": "In Stock",
+      "casNo": "83150-76-9",
+      "molecularFormula": "C49H66N10O10S2",
+      "molecularWeight": "1019.24",
+      "hsnCode": "38229010",
+      "countryOfOrigin": "India",
+      "shippingTemperature": "Ambient",
+      "description": "Octreotide is a synthetic octapeptide that mimics natural somatostatin. It is used to treat acromegaly, carcinoid tumors, and other conditions.",
+      "impurities": [
+        {
+          "id": "impurity-1",
+          "name": "Thr-O-Glycolyl",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O12S2",
+          "molecularWeight": "1077.45",
+          "iupacName": "D-Phe-Cys-Phe-D-Trp-Lys-Thr-Cys-Thr(Glycolated)(Primary-OH)-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Thr-O-Glycolyl.png"
+        },
+        {
+          "id": "impurity-2",
+          "name": "Thr-O-2-Glycolyl",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O12S2",
+          "molecularWeight": "1077.45",
+          "iupacName": "D-P D-Phe-Cys-Phe-D-Trp-Lys-Thr-Cys -Thr(Glycolated)(Secondary-OH)-ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Thr-O-2-Glycolyl.png"
+        },
+        {
+          "id": "impurity-3",
+          "name": "Thr-O-1-Diglycolyl Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C53H70N10O14S2",
+          "molecularWeight": "1135.45",
+          "iupacName": "D-phenylalanyl-L-cystyl-L-phenylalanyl-D-tryptophyl-L-lysyl-L-threonyl-L-cystyl-(di Glycolyl) threoninol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Thr-O-1-Diglycolyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-4",
+          "name": "Thr-O-2-Diglycolyl Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C53H70N10O14S2",
+          "molecularWeight": "1135.45",
+          "iupacName": "D-P D-Phe-Cys-Phe-D-Trp-Lys-Thr-Cys-Thr(Diglycolyl)(Secondary-OH)-ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Thr-O-2-Diglycolyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-5",
+          "name": "Lys -Glycolyl Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O12S2",
+          "molecularWeight": "1077.45",
+          "iupacName": "D-Phe-Cys-Phe-D-Trp-Lys(Glycolated)-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Lys-Glycolyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-6",
+          "name": "Lys-Diglycolide Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C53H70N10O14S2",
+          "molecularWeight": "1135.45",
+          "iupacName": "D-Phe-Cys-Phe-D-Trp-Lys(DiGlycolyl)-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Lys-Diglycolide-Octreotide.png"
+        },
+        {
+          "id": "impurity-7",
+          "name": "D-Phe-1-Glycolyl Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O12S2",
+          "molecularWeight": "1077.45",
+          "iupacName": "D-Phe(Glycolated)-Cys-Phe-D-Trp-Lys-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/D-Phe-1-Glycolyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-8",
+          "name": "D-Phe Diglycolyl Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C53H70N10O14S2",
+          "molecularWeight": "1135.45",
+          "iupacName": "D-Phe(DiGlycolyl)-Cys-Phe-D-Trp-Lys-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/D-Phe-Diglycolyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-9",
+          "name": "D-Phe-(Lactide) Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C55H74N10O14S2",
+          "molecularWeight": "1163.45",
+          "iupacName": "D-Phe(Lactide)-Cys-Phe-D-Trp-Lys-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/D-Phe-Lactide-Octreotide.png"
+        },
+        {
+          "id": "impurity-10",
+          "name": "Lys-(Lactoyl) Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H70N10O12S2",
+          "molecularWeight": "1091.45",
+          "iupacName": "D-Phe-Cys-Phe-D-Trp-Lys(Lactoyl)-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Lys-Lactoyl-Octreotide.png"
+        },
+        {
+          "id": "impurity-11",
+          "name": "Lys-(Lactide) Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C55H74N10O14S2",
+          "molecularWeight": "1163.45",
+          "iupacName": "D-Phe-Cys-Phe-D-Trp-Lys(Lactide)-Thr-Cys-Thr-Ol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/Lys-Lactide-Octreotide.png"
+        },
+        {
+          "id": "impurity-12",
+          "name": "L-Di-Lactolyl-Thr-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C55H74N10O14S2",
+          "molecularWeight": "1163.45",
+          "iupacName": "D-phenylalanyl-L-cystyl-L-phenylalanyl-D-tryptophyl-L-lysyl (L-Di-Lactolyl) -L-threonyl-L-cystyl- threoninol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/L-Di-Lactolyl-Thr-Octreotide.png"
+        },
+        {
+          "id": "impurity-13",
+          "name": "D-Di-Lactolyl-Thr-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C55H74N10O14S2",
+          "molecularWeight": "1163.45",
+          "iupacName": "D-phenylalanyl-L-cystyl-L-phenylalanyl-D-tryptophyl-L-lysyl (D-Di-Lactolyl) -L-threonyl-L-cystyl- threoninol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/D-Di-Lactolyl-Thr-Octreotide.png"
+        },
+        {
+          "id": "impurity-14",
+          "name": "(Des-Thr-o18)-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C45H57N9O9S2",
+          "molecularWeight": "932.1",
+          "iupacName": "(4R,7S,10S,13R,16S,19R)-13-((1H-indol-3-yl)methyl)-19-((R)-2-amino-3-phenylpropanamido)-10-(4-aminobutyl)-16-benzyl-7-((R)-1-hydroxyethyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carboxylic acid",
+          "structureImage": "/Des-Thr-o18-Octreotide.png"
+        },
+        {
+          "id": "impurity-15",
+          "name": "Cyclic Methylene Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C50H66N10O10S2",
+          "molecularWeight": "1031.25",
+          "iupacName": "(4S,7S,10S,13R,16S,19R)-13-((1H-indol-3-yl)methyl)-10-(4-aminobutyl)-16-benzyl-19-((R)-4-benzyl-5-oxoimidazolidin-1-yl)-N-((3R)-1,3-dihydroxybutan-2-yl)-7-(1-hydroxyethyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carboxamide",
+          "structureImage": "/Cyclic-Methylene-Octreotide.png"
+        },
+        {
+          "id": "impurity-16",
+          "name": "L-Threoninol(Ac)-8-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O11S2",
+          "molecularWeight": "1061.45",
+          "iupacName": "(D-Phenylalanyl-L-cysteinyl-L-phenylalanyl-D-tryptophyl-L-lysyl-L-threonyl-N-[(2R,3R)-1-acetoxy-3-hydroxybutan-2-yl]-Lcysteinamide cyclic (2→7)-disulfide)",
+          "structureImage": "/L-Threoninol-Ac-8-Octreotide.png"
+        },
+        {
+          "id": "impurity-17",
+          "name": "D-Phe(3)-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C49H66N10O10S2",
+          "molecularWeight": "1019.25",
+          "iupacName": "D-phenylalanyl-L-cystyl-D-phenylalanyl-D-tryptophyl-L-lysyl-L-threonyl-L-cystyl-L-threoninol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/D-Phe-3-Octreotide.png"
+        },
+        {
+          "id": "impurity-18",
+          "name": "L-Phe(1)-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C49H66N10O10S2",
+          "molecularWeight": "1019.25",
+          "iupacName": "L-phenylalanyl-L-cystyl-L-phenylalanyl-D-tryptophyl-L-lysyl-L-threonyl-L-cystyl-L-threoninol (Disulfide Bridge between Cys2-Cys7)",
+          "structureImage": "/L-Phe-1-Octreotide.png"
+        },
+        {
+          "id": "impurity-19",
+          "name": "Acetyl-Lys5-octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O11S2",
+          "molecularWeight": "1061.45",
+          "iupacName": "(4R, 7S, 10S, 13S, 16S, 19R)-13-((1H-indol-3-yl)methyl)-10-(4-acetamidobutyl)-19-((R)-2-amino-3-phenylpropanamido)-16-benzyl-N-((2S, 3S)-1,3-dihydroxybutan-2-yl)-7-((R)-1-hydroxyethyl)-6, 9, 12, 15, 18-pentaoxo-1, 2-dithia-5, 8, 11, 14, 17-pentaazacycloicosane-4-carboxamide",
+          "structureImage": "/Acetyl-Lys5-octreotide.png"
+        },
+        {
+          "id": "impurity-20",
+          "name": "Acetyl-Phe1-octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C51H68N10O11S2",
+          "molecularWeight": "1061.45",
+          "iupacName": "(4R, 7S, 10S, 13S, 16S, 19R)-13-((1H-indol-3-yl)methyl)-19-((R)-2-acetamido-3-phenylpropanamido)-10-(4-aminobutyl)-16-benzyl-N-((2S, 3S)-1,3-dihydroxybutan-2-yl)-7-((R)-1-hydroxyethyl)-6, 9, 12, 15, 18-pentaoxo-1, 2-dithia-5, 8, 11, 14, 17-pentaazacycloicosane-4-carboxamide",
+          "structureImage": "/Acetyl-Phe1-octreotide.png"
+        },
+        {
+          "id": "impurity-21",
+          "name": "Octreotide EP Impurity E or Trisulfide Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C49H66N10O10S3",
+          "molecularWeight": "1051.3",
+          "iupacName": "(5R, 8S, 11S, 14R, 17S, 20R)-14-((1H-indol-3-yl)methyl)-20-((R)-2-amino-3-phenylpropanamido)-11-(4-aminobutyl)-17-benzyl-N-((2R, 3R)-1,3-dihydroxybutan-2-yl)-8-((R)-1-hydroxyethyl)-7, 10, 13, 16, 19-pentaoxo-1, 2, 3-trithia-6, 9, 12, 15, 18-pentaazacyclohenicosane-5-carboxamide",
+          "synonym": "D-Phenylalanyl-S-sulfanyl-L-cysteinyl-L-phenylalanyl-D-tryptophyl-L-lysyl-L-threonyl-L-cysteinyl-L-threoninol cyclic (2 → 7)-trisulfide",
+          "structureImage": "/Octreotide-EP-Impurity-E.png"
+        },
+        {
+          "id": "impurity-22",
+          "name": "L-Trp4-Octreotide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C49H66N10O10S2",
+          "molecularWeight": "1019.25",
+          "iupacName": "(4R, 7S, 10S, 13R, 16S, 19R)-13-((1H-indol-3-yl)methyl)-19-((R)-2-amino-3-phenylpropanamido)-10-(4-aminobutyl)-16-benzyl-N-((2S, 3S)-1, 3-dihydroxybutan-2-yl)-7-((R)-1-hydroxyethyl)-6, 9, 12, 15, 18-pentaoxo-1, 2-dithia-5, 8, 11, 14, 17-pentaazacycloicosane-4-carboxamide",
+          "structureImage": "/L-Trp4-Octreotide.png"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "plecanatide",
+      "name": "Plecanatide",
+      "status": "In Stock",
+      "casNo": "467426-54-6",
+      "molecularFormula": "C65H104N18O26S4",
+      "molecularWeight": "1681.89",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "retatrutide",
+      "name": "Retatrutide",
+      "status": "In Stock",
+      "casNo": "2381089-83-2",
+      "molecularFormula": "C250H394N66O68S",
+      "molecularWeight": "5529.31",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "semaglutide",
+      "name": "Semaglutide",
+      "status": "In Stock",
+      "casNo": "910463-68-2",
+      "molecularFormula": "C187H291N45O59",
+      "molecularWeight": "4113.58",
+      "hsnCode": "38229010",
+      "countryOfOrigin": "India",
+      "shippingTemperature": "Ambient",
+      "description": "Semaglutide is a glucagon-like peptide-1 (GLP-1) receptor agonist used for the treatment of type 2 diabetes and obesity. It helps lower blood sugar levels and promotes weight loss.",
+      "impurities": [
+        {
+          "id": "impurity-1",
+          "name": "D-[His]-1-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "D-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-His-1-Semaglutide.png"
+        },
+        {
+          "id": "impurity-2",
+          "name": "Des-[His]-1-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C181H284N42O58",
+          "molecularWeight": "3976.5",
+          "iupacName": "H-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Des-His-1-Semaglutide.png"
+        },
+        {
+          "id": "impurity-3",
+          "name": "[Glu]-17-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O60",
+          "molecularWeight": "4114.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Glu-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Glu-17-Semaglutide.png"
+        },
+        {
+          "id": "impurity-4",
+          "name": "Des-Thr5-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C183H284N44O57",
+          "molecularWeight": "4012.45",
+          "iupacName": "H-His-Aib-Glu-Gly-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Des-Thr5-Semaglutide.png"
+        },
+        {
+          "id": "impurity-5",
+          "name": "D-[Glu]15-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-D-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Glu-15-Semaglutide.png"
+        },
+        {
+          "id": "impurity-6",
+          "name": "Endo-Gly³¹-semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C189H294N46O60",
+          "molecularWeight": "4170.7",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly-Gly",
+          "structureImage": "/Endo-Gly-31-semaglutide.png"
+        },
+        {
+          "id": "impurity-7",
+          "name": "Des-[Gly]-31-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C185H288N44O58",
+          "molecularWeight": "4056.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg",
+          "structureImage": "/Des-Gly-31-Semaglutide.png"
+        },
+        {
+          "id": "impurity-8",
+          "name": "[4-31]-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C172H270N40O54",
+          "molecularWeight": "3762.3",
+          "iupacName": "Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/4-31-Semaglutide.png"
+        },
+        {
+          "id": "impurity-9",
+          "name": "D-[Asp]-9-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-D-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Asp-9-Semaglutide.png"
+        },
+        {
+          "id": "impurity-10",
+          "name": "D-[Arg]-28-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-D-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Arg-28-Semaglutide.png"
+        },
+        {
+          "id": "impurity-11",
+          "name": "D-[Ser]-11-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-D-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Ser-11-Semaglutide.png"
+        },
+        {
+          "id": "impurity-12",
+          "name": "D-[Ser]-8-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-D-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Ser-8-Semaglutide.png"
+        },
+        {
+          "id": "impurity-13",
+          "name": "D-[Phe]-6-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-D-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Phe-6-Semaglutide.png"
+        },
+        {
+          "id": "impurity-14",
+          "name": "D-[Phe]-22-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-D-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/D-Phe-22-Semaglutide.png"
+        },
+        {
+          "id": "impurity-15",
+          "name": "Des-Aib2-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C183H284N44O58",
+          "molecularWeight": "4028.5",
+          "iupacName": "H-His-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-D-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Des-Aib2-Semaglutide.png"
+        },
+        {
+          "id": "impurity-16",
+          "name": "Des-[Oct-γ-Glu-AEEA-AEEA]-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C152H230N42O47",
+          "molecularWeight": "3397.8",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys-Glu-D-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Des-Oct-g-Glu-AEEA-AEEA-Semaglutide.png"
+        },
+        {
+          "id": "impurity-17",
+          "name": "Des-[His-Aib]-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C177H277N41O57",
+          "molecularWeight": "3891.39",
+          "iupacName": "H-Glu-Gly-Thr-Phe-Thr-Ser-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-D-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Des-His-Aib-Semaglutide.png"
+        },
+        {
+          "id": "impurity-18",
+          "name": "Beta-Asp-9-Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H291N45O59",
+          "molecularWeight": "4113.6",
+          "iupacName": "H-His-Aib-Glu-Gly-Thr-Phe-Thr-Ser-Beta-Asp-Val-Ser-Ser-Tyr-Leu-Glu-Gly-Gln-Ala-Ala-Lys(AEEA-AEEA-γ-Glu-Octadecanedioic)-Glu-Phe-Ile-Ala-Trp-Leu-Val-Arg-Gly-Arg-Gly",
+          "structureImage": "/Beta-Asp-9-Semaglutide.png"
+        },
+        {
+          "id": "impurity-19",
+          "name": "2-Oxo-His Semaglutide",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C187H289N45O60",
+          "molecularWeight": "4127.6",
+          "iupacName": "(3S,9S,12S,15S,18S,21S,24S,27S,30S,33S,36S,39S,45S,48S,51S,54S,81R)-54-(((6S,12S,15S,18S,21S,24S,27S,30S,33S)-21-((1H-indol-3-yl)methyl)-1-amino-30-benzyl-27-((S)-sec-butyl)-35-carboxy-6-((carboxymethyl)carbamoyl)-12-(3-guanidinopropyl)-1-imino-18-isobutyl-15-isopropyl-24-methyl-8,11,14,17,20,23,26,29,32-nonaoxo-2,7,10,13,16,19,22,25,28,31-decaazapentatriacontan-33-yl)carbamoyl)-3-(2-((S)-2-amino-3-(2-oxo-2H-imidazol-4-yl)propanamido)-2-methylpropanamido)-45-(3-amino-3-oxopropyl)-12-benzyl-39-(2-carboxyethyl)-21-(carboxymethyl)-33-(4-hydroxybenzyl)-9,15-bis((R)-1-hydroxyethyl)-18,27,30-tris(hydroxymethyl)-36-isobutyl-24-isopropyl-48,51-dimethyl-4,7,10,13,16,19,22,25,28,31,34,37,40,43,46,49,52,60,69,78,83-henicosaoxo-62,65,71,74-tetraoxa-5,8,11,14,17,20,23,26,29,32,35,38,41,44,47,50,53,59,68,77,82-henicosaazanonanonacontane-1,81,99-tricarboxylic acid",
+          "structureImage": "/2-Oxo-His-Semaglutide.png"
+        }
+      ],
+      "related": []
+    },
+    {
+      "id": "teduglutide",
+      "name": "Teduglutide",
+      "status": "In Stock",
+      "casNo": "197922-42-2",
+      "molecularFormula": "C164H252N44O55S",
+      "molecularWeight": "3752.13",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "teriparatide",
+      "name": "Teriparatide",
+      "status": "In Stock",
+      "casNo": "52232-67-4",
+      "molecularFormula": "C181H291N55O51S2",
+      "molecularWeight": "4117.72",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "terlipressin",
+      "name": "Terlipressin",
+      "status": "In Stock",
+      "casNo": "14636-12-5",
+      "molecularFormula": "C52H74N16O15S2",
+      "molecularWeight": "1227.37",
+      "hsnCode": "38229010",
+      "countryOfOrigin": "India",
+      "shippingTemperature": "Ambient",
+      "description": "Terlipressin is an analogue of vasopressin used as a vasoactive drug to manage low blood pressure. It is a vasopressin receptor agonist.",
+      "impurities": [
+        {
+          "id": "impurity-a",
+          "name": "Terlipressin EP Impurity A",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C50H71N15O14S2",
+          "molecularWeight": "1170.33",
+          "iupacName": "Des-1-glycine-terlipressin",
+          "synonym": "Des-1-glycine-terlipressin",
+          "structureImage": "/Terlipressin-EP-Impurity-A.png"
+        },
+        {
+          "id": "impurity-b",
+          "name": "Terlipressin EP Impurity B",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C48H68N14O13S2",
+          "molecularWeight": "1113.28",
+          "iupacName": "Des-1,2-diglycine-terlipressin",
+          "synonym": "Des-1,2-diglycine-terlipressin"
+        },
+        {
+          "id": "impurity-c",
+          "name": "Terlipressin EP Impurity C",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C46H65N13O12S2",
+          "molecularWeight": "1056.23",
+          "iupacName": "Des-(1-3)-terlipressin",
+          "synonym": "Des-(1-3)-terlipressin"
+        },
+        {
+          "id": "impurity-d",
+          "name": "Terlipressin EP Impurity D",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C54H76N16O16S2",
+          "molecularWeight": "1269.42",
+          "iupacName": "N1-Acetylterlipressin",
+          "synonym": "N1-Acetylterlipressin"
+        },
+        {
+          "id": "impurity-e",
+          "name": "Terlipressin EP Impurity E",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H74N16O15S2",
+          "molecularWeight": "1227.38",
+          "iupacName": "(S)-N-((S)-6-Amino-1-((2-amino-2-oxoethyl)amino)-1-oxohexan-2-yl)-1-((4R,7S,10S,13R,16S,19R)-7-(2-amino-2-oxoethyl)-10-(3-amino-3-oxopropyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carbonyl)pyrrolidine-2-carboxamide",
+          "synonym": "[6-D-Phenylalanine]terlipressin"
+        },
+        {
+          "id": "impurity-f",
+          "name": "Terlipressin EP Impurity F",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H73N15O16S2",
+          "molecularWeight": "1228.37",
+          "iupacName": "3-((4R,7S,10S,13S,16S,19R)-4-((S)-2-(((S)-6-Amino-1-((2-amino-2-oxoethyl)amino)-1-oxohexan-2-yl)carbamoyl)pyrrolidine-1-carbonyl)-7-(2-amino-2-oxoethyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosan-10-yl)propanoic Acid",
+          "synonym": "[7-L-Glutamic acid]terlipressin"
+        },
+        {
+          "id": "impurity-g",
+          "name": "Terlipressin EP Impurity G",
+          "status": "In Stock",
+          "molecularFormula": "C52H73N15O16S2",
+          "molecularWeight": "1228.37",
+          "iupacName": "(4R,8S,11S,14S,17S,20R)-4-(2-((S)-1-(((S)-6-Amino-1-((2-amino-2-oxoethyl)amino)-1-oxohexan-2-yl)amino)pyrrolidin-2-yl)-2-oxoacetyl)-11-(3-amino-3-oxopropyl)-20-(2-(2-(2-aminoacetamido)acetamido)acetamido)-14-benzyl-17-(4-hydroxybenzyl)-6,10,13,16,19-pentaoxo-1,2-dithia-5,9,12,15,18-pentaazacyclohenicosane-8-carboxylic Acid",
+          "synonym": "[8-L-β-Aspartic acid]terlipressin",
+          "smiles": "O=C([C@@H](NC([C@H](CCC(N)=O)NC([C@H](CC1=CC=CC=C1)NC([C@H](CC2=CC=C(O)C=C2)N3)=O)=O)=O)CC(N[C@H](C(C([C@H]4N(N[C@@H](CCCCN)C(NCC(N)=O)=O)CCC4)=O)=O)CSSC[C@H](NC(CNC(CNC(CN)=O)=O)=O)C3=O)=O)O"
+        },
+        {
+          "id": "impurity-h",
+          "name": "Terlipressin EP Impurity H",
+          "status": "Synthesis on demand",
+          "casNo": "159594-68-0",
+          "molecularFormula": "C52H73N15O16S2",
+          "molecularWeight": "1228.37",
+          "iupacName": "Vasopressin, N-[N-(N-glycylglycyl)glycyl]-5-L-aspartic acid-8-L-lysine; 2-((4R,7S,10S,13S,16S,19R)-4-((S)-2-(((S)-6-amino-1-((2-amino-2-oxoethyl)amino)-1-oxohexan-2-yl)carbamoyl)pyrrolidine-1-carbonyl)-10-(3-amino-3-oxopropyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosan-7-yl)acetic Acid",
+          "synonym": "[8-L-α-Aspartic acid]terlipressin"
+        },
+        {
+          "id": "impurity-i",
+          "name": "Terlipressin EP Impurity I",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H73N15O16S2",
+          "molecularWeight": "1228.37",
+          "iupacName": "((4R,7S,10S,13S,16S,19R)-7-(2-Amino-2-oxoethyl)-10-(3-amino-3-oxopropyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carbonyl)-L-prolyl-L-lysylglycine",
+          "synonym": "[12-Glycine]terlipressin"
+        },
+        {
+          "id": "impurity-j",
+          "name": "Terlipressin EP Impurity J",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C54H77N15O16S2",
+          "molecularWeight": "1256.42",
+          "iupacName": "Ethyl ((4R,7S,10S,13S,16S,19R)-7-(2-amino-2-oxoethyl)-10-(3-amino-3-oxopropyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carbonyl)-L-prolyl-L-lysylglycinate",
+          "synonym": "[12-Glycine]terlipressin Ethyl Ester"
+        },
+        {
+          "id": "impurity-k",
+          "name": "Terlipressin EP Impurity K",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H72N14O17S2",
+          "molecularWeight": "1229.35",
+          "iupacName": "3-((4R,7S,10S,13S,16S,19R)-4-((S)-2-(((S)-6-Amino-1-((carboxymethyl)amino)-1-oxohexan-2-yl)carbamoyl)pyrrolidine-1-carbonyl)-7-(2-amino-2-oxoethyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosan-10-yl)propanoic Acid",
+          "synonym": "[7-L-Glutamic acid,12-glycine]terlipressin"
+        },
+        {
+          "id": "impurity-l",
+          "name": "Terlipressin EP Impurity L",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H72N14O17S2",
+          "molecularWeight": "1229.35",
+          "iupacName": "8-L-Aspartic acid,12-glycine]terlipressin",
+          "synonym": "[8-L-Aspartic acid,12-glycine]terlipressin"
+        },
+        {
+          "id": "dimer-impurity",
+          "name": "Terlipressin Dimer Impurity",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C104H145N31O30S4",
+          "molecularWeight": "2437.7",
+          "iupacName": "(4R,7S,10S,13S,16S,19R)-N-(2-((2-((4-((S)-6-amino-2-(((S)-2-(2-((4R,7S,10S,13S,16S,19R)-7-(2-amino-2-oxoethyl)-10-(3-amino-3-oxopropyl)-19-(2-(2-(2-aminoacetamido)acetamido)acetamido)-13-benzyl-16-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosan-4-yl)-2-oxoacetyl)pyrrolidin-1-yl)amino)hexanamido)-2,3-dioxobutyl)amino)-2-oxoethyl)amino)-2-oxoethyl)-16-(2-amino-2-oxoethyl)-19-(((S)-2-((S)-7-amino-3-(2-hydrazinylacetamido)-2-oxoheptanoyl)pyrrolidin-1-yl)amino)-13-(3-amino-3-oxopropyl)-10-benzyl-7-(4-hydroxybenzyl)-6,9,12,15,18-pentaoxo-1,2-dithia-5,8,11,14,17-pentaazacycloicosane-4-carboxamide",
+          "synonym": "Terlipressin Dimer Impurity"
+        },
+        {
+          "id": "parallel-dimer",
+          "name": "Terlipressin Parallel Dimer",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C105H147N31O32S4",
+          "molecularWeight": "2483.76",
+          "iupacName": "N-(L-lysyl)-N-((S)-2-(2-((4R,7S,10S,13S,16S,19R,24R,27S,30S,33S,36S,39R)-39-(2-((S)-1-(((S)-6-amino-1-((3-amino-2,3-dioxopropyl)amino)-1-oxohexan-2-yl)amino)pyrrolidin-2-yl)-2-oxoacetyl)-7,36-bis(2-amino-2-oxoethyl)-10,33-bis(3-amino-3-oxopropyl)-19,24-bis(2-(2-(2-aminoacetamido)acetamido)acetamido)-13,30-dibenzyl-16,27-bis(4-hydroxybenzyl)-6,9,12,15,18,25,28,31,34,37-decaoxo-1,2,21,22-tetrathia-5,8,11,14,17,26,29,32,35,38-decaazacyclotetracontan-4-yl)-2-oxoacetyl)pyrrolidin-1-yl)glycine",
+          "synonym": "Terlipressin Parallel Dimer"
+        },
+        {
+          "id": "antiparallel-dimer",
+          "name": "Terlipressin Antiparallel Dimer",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C105H147N31O32S4",
+          "molecularWeight": "2483.76",
+          "iupacName": "N-(L-lysyl)-N-((S)-2-(2-((4R,7S,10S,13S,16S,19R,24R,27S,30S,33S,36S,39R)-24-(2-((S)-1-(((S)-6-amino-1-((3-amino-2,3-dioxopropyl)amino)-1-oxohexan-2-yl)amino)pyrrolidin-2-yl)-2-oxoacetyl)-7,27-bis(2-amino-2-oxoethyl)-10,30-bis(3-amino-3-oxopropyl)-19,39-bis(2-(2-(2-aminoacetamido)acetamido)acetamido)-13,33-dibenzyl-16,36-bis(4-hydroxybenzyl)-6,9,12,15,18,26,29,32,35,38-decaoxo-1,2,21,22-tetrathia-5,8,11,14,17,25,28,31,34,37-decaazacyclotetracontan-4-yl)-2-oxoacetyl)pyrrolidin-1-yl)glycine",
+          "synonym": "Terlipressin Antiparallel Dimer"
+        }
+      ],
+      "related": [
+        {
+          "id": "d-asn8-terlipressin",
+          "name": "D-Asn(8) Terlipressin",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H74N16O15S2",
+          "molecularWeight": "1227.4"
+        },
+        {
+          "id": "d-lys11-terlipressin",
+          "name": "D-Lys(11)-Terlipressin",
+          "status": "Synthesis on demand",
+          "molecularFormula": "C52H74N16O15S2",
+          "molecularWeight": "1227.4"
+        },
+        {
+          "id": "terlipressin-acetate",
+          "name": "Terlipressin Acetate",
+          "status": "In Stock",
+          "casNo": "914453-96-6",
+          "molecularFormula": "C52H74N16O15S2 : C2H4O2",
+          "molecularWeight": "1227.4 : 60.1"
+        }
+      ]
+    },
+    {
+      "id": "tirzepatide",
+      "name": "Tirzepatide",
+      "status": "In Stock",
+      "casNo": "2023788-19-2",
+      "molecularFormula": "C225H348N48O68",
+      "molecularWeight": "4813.45",
+      "impurities": [],
+      "related": []
+    },
+    {
+      "id": "vosoritide",
+      "name": "Vosoritide",
+      "status": "In Stock",
+      "casNo": "1391048-45-7",
+      "molecularFormula": "C191H296N58O59S",
+      "molecularWeight": "4370.87",
+      "impurities": [],
+      "related": []
+    }
+  ]
+}

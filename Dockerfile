@@ -4,10 +4,10 @@ RUN apk add --no-cache libc6-compat
 WORKDIR /app
 
 # Copy package files
-COPY package.json ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 
-# Install dependencies with npm
-RUN npm install --legacy-peer-deps
+# Install the exact locked versions
+RUN npm install -g pnpm@10.28.0 && pnpm install --frozen-lockfile
 
 # Stage 2: Builder
 FROM node:20-alpine AS builder

@@ -57,9 +57,9 @@ export function Footer() {
             <h4 className="text-sm font-semibold text-white mb-5 uppercase tracking-wider">Legal</h4>
             <ul className="space-y-3 text-sm">
               {[
-                { href: "#", label: "Privacy Policy" },
-                { href: "#", label: "Terms of Service" },
-                { href: "#", label: "Compliance" },
+                { href: "/privacy", label: "Privacy Policy" },
+                { href: "/terms", label: "Terms of Service" },
+                { href: "/compliance", label: "Compliance" },
               ].map(({ href, label }) => (
                 <li key={label}>
                   <Link href={href} className="text-white/60 hover:text-cyan-400 transition-colors duration-300 inline-block hover:translate-x-1">
