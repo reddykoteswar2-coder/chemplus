@@ -3,6 +3,7 @@ import { notFound } from "next/navigation"
 import { DetailLayout, ItemCard, ItemSection, ProductPageShell, TextDetails } from "@/components/product-parts"
 import { StructureVisual } from "@/components/structure-visual"
 import { getCatalog, getImpurity } from "@/lib/catalog"
+import { pageMetadata } from "@/lib/site"
 
 type Props = { params: Promise<{ slug: string; impurity: string }> }
 
@@ -32,7 +33,7 @@ export async function generateMetadata(props: Props): Promise<Metadata> {
   const description = `${impurity.name}, a ${product.name} impurity reference standard from ChemPlus Pharma${
     facts.length ? `: ${facts.join(", ")}` : ""
   }. Request a quote.`
-  return { title, description, openGraph: { title, description, url: `/products/${product.id}/${impurity.id}` } }
+  return pageMetadata(title, description, `/products/${product.id}/${impurity.id}`)
 }
 
 export default async function ImpurityPage(props: Props) {

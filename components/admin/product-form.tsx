@@ -203,9 +203,11 @@ export function ProductForm({ product, revision }: { product: Product | null; re
 
   const originalImpurityIds = new Set(product?.impurities.map((item) => item.id))
   const keptIds = new Set(impurities.map((item) => item.id))
+  // A new product ID also moves every impurity page, because their addresses start with it
+  const productMoved = product !== null && product.id !== main.id
   const removedAddresses = [
-    ...(product && product.id !== main.id ? [`/products/${product.id}`] : []),
-    ...[...originalImpurityIds].filter((id) => !keptIds.has(id)).map((id) => `/products/${product!.id}/${id}`),
+    ...(productMoved ? [`/products/${product.id}`] : []),
+    ...[...originalImpurityIds].filter((id) => productMoved || !keptIds.has(id)).map((id) => `/products/${product!.id}/${id}`),
   ]
 
   return (

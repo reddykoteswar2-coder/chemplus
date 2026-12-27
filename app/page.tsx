@@ -9,14 +9,15 @@ import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { HeroCarousel } from "@/components/hero-carousel"
 import { AnimatedBlobBackground } from "@/components/animated-blob-background"
+import { SITE_URL } from "@/lib/site"
 
 export default function HomePage() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "ChemPlus Pharma Private Limited",
-    url: "https://chempluspharma.com",
-    logo: "https://chempluspharma.com/chemplus-logo.png",
+    url: SITE_URL,
+    logo: `${SITE_URL}/chemplus-logo.png`,
     description:
       "ChemPlus Pharma Private Limited - Your trusted partner in pharmaceutical reference standards, API products, custom synthesis, and analytical services.",
     address: {

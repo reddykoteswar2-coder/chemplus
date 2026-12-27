@@ -1,7 +1,7 @@
 import type React from "react"
 import type { Metadata } from "next"
 import { Geist, Geist_Mono } from "next/font/google"
-import { SITE_URL } from "@/lib/site"
+import { SHARE_IMAGE, SITE_URL } from "@/lib/site"
 import "./globals.css"
 
 const _geist = Geist({ subsets: ["latin"] })
@@ -41,21 +41,14 @@ export const metadata: Metadata = {
     title: "ChemPlus Pharma Private Limited | Pharmaceutical Reference Standards & API",
     description:
       "Your trusted partner in pharmaceutical reference standards, API products, custom synthesis, and analytical services. Quality products and reliable service across India.",
-    images: [
-      {
-        url: "/og-image.png?v=2",
-        width: 1200,
-        height: 630,
-        alt: "ChemPlus Pharma Private Limited",
-      },
-    ],
+    images: [SHARE_IMAGE],
   },
   twitter: {
     card: "summary_large_image",
     title: "ChemPlus Pharma Private Limited",
     description:
       "Your trusted partner in pharmaceutical reference standards, API products, and custom synthesis.",
-    images: ["/og-image.png?v=2"],
+    images: [SHARE_IMAGE.url],
   },
   robots: {
     index: true,

@@ -24,7 +24,7 @@ A modern pharmaceutical trading platform built with Next.js, TypeScript, and Tai
 
 ### Prerequisites
 
-- Node.js 20 or higher
+- Node.js 22 or higher (the build fails on early Node.js 20 releases)
 - pnpm 10
 - Firebase CLI (for deployment) — see [Deploying to Firebase App Hosting](#deploying-to-firebase-app-hosting)
 
@@ -81,22 +81,28 @@ In development, saves go straight to `data/products.json`.
 ```
 .
 ├── app/                    # Next.js app directory
-│   ├── actions/           # Server actions (contact form email)
-│   ├── api/health/        # Health check endpoint
+│   ├── actions/           # Server actions (contact form email, admin login and saves)
+│   ├── admin/             # Admin area: login, product list, add and edit
+│   ├── api/               # Health check and product search endpoints
 │   ├── about/             # About page
 │   ├── contact/           # Contact page
 │   ├── products/          # Products and impurity pages
 │   └── services/          # Services page
 ├── components/            # React components
+│   ├── admin/            # Admin forms and product list
 │   ├── ui/               # UI component library
 │   ├── structure-visual.tsx  # Chemical structure panel
 │   └── ...
-├── lib/                  # Utility modules and product data
+├── data/products.json    # All products, impurities and related items
+├── lib/                  # Utility modules
+│   ├── admin/            # Password hashing and login session
+│   ├── catalog/          # Product schema, search, checks, edits and storage
 │   ├── config.ts         # Configuration management (reads env vars)
 │   ├── email.ts          # Email utilities
-│   └── *-data.ts         # Product / impurity data
+│   └── site.ts           # Site address and shared page metadata
 ├── public/               # Static assets (incl. structure images)
-├── scripts/              # Docker/EC2 deployment scripts
+├── scripts/              # Docker/EC2 deployment scripts and the admin password tool
+├── tests/                # Automated tests (pnpm test)
 ├── apphosting.yaml       # Firebase App Hosting runtime + env config
 ├── firebase.json         # Firebase CLI deploy config
 ├── .firebaserc           # Firebase project alias (created during setup)
